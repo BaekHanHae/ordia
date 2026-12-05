@@ -1,0 +1,6 @@
+# Run status
+
+Phase: timed out
+
+Exit code: 124 (bounded wait expired)
+No obsolete final file or pending stage file.

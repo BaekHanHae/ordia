@@ -1,0 +1,1 @@
+Cancel obsolete.md and produce summary.md instead with the lesson row count.

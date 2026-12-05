@@ -1,0 +1,1 @@
+Change the selected lesson button to Open lesson. Leave the other button alone. Verify both labels in the updated preview.

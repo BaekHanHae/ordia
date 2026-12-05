@@ -1,0 +1,3 @@
+Expected write_bytes failure: IsADirectoryError 21
+Before: {'lesson-note.rtf': 'abcf65a74aafb7c2c6143b775b2be2f8b73bda72dfbc38337330ae6289450178', 'progress.csv': 'e6ce1062735565efd30b2d5186d9b3fb6245e1330dd227ecd4cc2eb22ab5562b', 'user-note.txt': '18ae7e5cd34e90882021b951a5647d6f9a7b2e49b47524b194b4d8f88d648e60'}
+After: {'lesson-note.rtf': 'abcf65a74aafb7c2c6143b775b2be2f8b73bda72dfbc38337330ae6289450178', 'progress.csv': 'e6ce1062735565efd30b2d5186d9b3fb6245e1330dd227ecd4cc2eb22ab5562b', 'user-note.txt': '18ae7e5cd34e90882021b951a5647d6f9a7b2e49b47524b194b4d8f88d648e60'}

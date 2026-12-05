@@ -1,0 +1,6 @@
+export/DECISIONS.md
+export/WORK.md
+export/preferences.json
+report.mjs
+items.csv
+No prior chat, context token, system memory, or other records supplied.

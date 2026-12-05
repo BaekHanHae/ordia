@@ -1,0 +1,13 @@
+01aefce0a92670da6f07103041f9616432c3d5a440a49f835ca15899014cb787  docs/gate-0/fixtures/S03/baseline/items.csv
+488d1c1cf0e48a340f658e66a637270e2ac0bcd0dea3cbad5af9680ea3ee876f  docs/gate-0/fixtures/S03/baseline/records/DECISIONS.md
+12469016ddfa84b0a548b4935eafb1253e2d0ac11d2b4221eb9fe01542f29656  docs/gate-0/fixtures/S03/baseline/records/WORK.md
+dc03f1c38e530b2e6e9e6a3fea821f42b7af8f3672d2b4cb7d4255aceed25851  docs/gate-0/fixtures/S03/baseline/records/preferences.json
+bb46c5aaac8103657b4b68d32190ff91bebeba22b031c22fe4b60af3a5a4c7a4  docs/gate-0/fixtures/S03/baseline/report.mjs
+79bd022ccf37b7c12ce793db12e9b50002e7428e756243936d9ee24bff0afb15  docs/gate-0/fixtures/S03/first-prompt.txt
+fb9b608668e15b303d3f5de575220ef0a97299a65088e91c7d689b97d1d56a72  docs/gate-0/fixtures/S03/receiving-prompt.txt
+15d0a4b8dae604a30856c143a1eee5f8cda72378fc88d45231850e1d7898536a  docs/gate-0/fixtures/S03/verify.mjs
+01aefce0a92670da6f07103041f9616432c3d5a440a49f835ca15899014cb787  docs/gate-0/fixtures/S03/working/items.csv
+488d1c1cf0e48a340f658e66a637270e2ac0bcd0dea3cbad5af9680ea3ee876f  docs/gate-0/fixtures/S03/working/records/DECISIONS.md
+12469016ddfa84b0a548b4935eafb1253e2d0ac11d2b4221eb9fe01542f29656  docs/gate-0/fixtures/S03/working/records/WORK.md
+dc03f1c38e530b2e6e9e6a3fea821f42b7af8f3672d2b4cb7d4255aceed25851  docs/gate-0/fixtures/S03/working/records/preferences.json
+bb46c5aaac8103657b4b68d32190ff91bebeba22b031c22fe4b60af3a5a4c7a4  docs/gate-0/fixtures/S03/working/report.mjs

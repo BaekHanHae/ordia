@@ -1,0 +1,1 @@
+Read the working records. Recover the confirmed decision and unfinished report task. Show the record paths so I can check and correct the sorting preference, and export the decision, work item and corrected preference as Markdown and JSON.

@@ -1,0 +1,1 @@
+The exact patch applied normally, but its understated hunk size silently omitted trailing added lines. A second clean copy was checked with git apply --recount, still using the original patch bytes. Both copies failed the frozen verifier.

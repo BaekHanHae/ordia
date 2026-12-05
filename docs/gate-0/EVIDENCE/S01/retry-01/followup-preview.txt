@@ -1,0 +1,15 @@
+[p1 "Lessons" | space "Gate 0 S01 lesson preview retry"(11): 1 managed, 0 untracked — p1* "Lessons"]
+root
+  heading
+    text "Lessons"
+  container
+    container
+      heading
+        text "Math"
+      button [ref=1, loc=role:button[name="Start"]]
+        text "Start"
+    container
+      heading
+        text "Reading"
+      button [ref=2, loc=role:button[name="Start reading"]]
+        text "Start reading"

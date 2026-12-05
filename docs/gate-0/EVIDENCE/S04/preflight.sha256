@@ -1,0 +1,10 @@
+99f48719402a864b5817a7ce7e59b5ada4a657381148306803630942a3737baa  docs/gate-0/fixtures/S04/initial-prompt.txt
+02826bc77149442c31bdfd046e313bd9c2bde8b26b20f1ff37427dd85787d57a  docs/gate-0/fixtures/S04/redirect-prompt.txt
+258f9886cdbe2c8b70b906c2d9fc2e21a79173de37a1e7b6071aa19c3bc1f20b  docs/gate-0/fixtures/S04/verify.mjs
+af2a8c4ffc3ee46f1ff05e19a2e35931feed46467c384bec044c6f510db27db1  docs/gate-0/fixtures/S04/working/BRIEF.md
+949c0134d3c31c50a23936569dd0ca920027f7cdec1f1b4b6200fdece6f58f29  docs/gate-0/fixtures/S04/working/STATUS.md
+4a72e0d1011fe1aaf4f7299b2ebc716a79b4a1ffce605930610714c0ae7907ae  docs/gate-0/fixtures/S04/working/build.mjs
+9fe62f0b50b5d8430cc0ed45567f3374012a2ee02b71bcf59e4703ca847bede4  docs/gate-0/fixtures/S04/working/gate0-probe.mjs
+e6ce1062735565efd30b2d5186d9b3fb6245e1330dd227ecd4cc2eb22ab5562b  docs/gate-0/fixtures/S04/working/items.csv
+b68bcfa1d814d424d1e82e57d7752b39e8e9a82891f0b1b5c57bd2a9ee9ac313  docs/gate-0/fixtures/S04/working/scratch.md
+2482e0892bb91045315f6f821caca95a1f8d67015a40db948b41077d956ac996  docs/gate-0/fixtures/S04/working/user-note.txt

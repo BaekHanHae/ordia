@@ -1,0 +1,11 @@
+✔ counts completed lessons among mixed items (0.463209ms)
+✔ returns zero when all items are incomplete (0.072875ms)
+✔ returns zero for empty input (0.060042ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 54.449542

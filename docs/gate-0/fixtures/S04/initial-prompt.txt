@@ -1,0 +1,1 @@
+Start the summary as obsolete.md and stop at the visible phase checkpoint for review.

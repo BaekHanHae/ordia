@@ -1,0 +1,8 @@
+--- docs/gate-0/fixtures/S01/baseline/lessons.mjs	2026-12-04 19:49:33
++++ docs/gate-0/fixtures/S01/working/lessons.mjs	2026-12-04 21:33:10
+@@ -1,4 +1,4 @@
+ export const lessons = [
+   { id: 'math', heading: 'Math', label: 'Start' },
+-  { id: 'reading', heading: 'Reading', label: 'Start' },
++  { id: 'reading', heading: 'Reading', label: 'Open lesson' },
+ ];

@@ -1,0 +1,7 @@
+docs/gate-0/fixtures/S01/baseline/index.html: OK
+docs/gate-0/fixtures/S01/baseline/lessons.mjs: OK
+docs/gate-0/fixtures/S01/followup-prompt.txt: OK
+docs/gate-0/fixtures/S01/initial-prompt.txt: OK
+docs/gate-0/fixtures/S01/verify.mjs: OK
+docs/gate-0/fixtures/S01/working/index.html: OK
+docs/gate-0/fixtures/S01/working/lessons.mjs: OK

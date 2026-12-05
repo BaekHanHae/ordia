@@ -1,0 +1,10 @@
+{
+  "model": "gemma4:e4b-it-qat",
+  "prompt": "Using only these exported records and starter files, propose the report edit that continues the open task. Provide the patch without asking for the original conversation.\n\n--- export/DECISIONS.md ---\nD-01: Exclude archived lessons.\n\n\n--- export/WORK.md ---\nTODO: Implement the lesson score report.\n\n\n--- export/preferences.json ---\n{\"sort\":\"descending\"}\n\n\n--- report.mjs ---\n// TODO: Implement the lesson score report.\n\n\n--- items.csv ---\nlesson,score,status\nreading,86,active\nmath,81,active\nhistory,95,archived\n\nReturn a unified diff for report.mjs only.",
+  "stream": false,
+  "options": {
+    "temperature": 0,
+    "num_predict": 1600
+  },
+  "keep_alive": 0
+}

@@ -1,0 +1,4 @@
+2026-12-05T18:22:16+0900 Operator reported DevTools selection ID reading for the restarted clean preview.
+Clean fixture match: {"id":"reading","heading":"Reading","label":"Start"}
+2026-12-05T18:23:04+0900 Initial edit verified in restarted browser preview: Math = Start; Reading = Open lesson.
+2026-12-05T18:23:41+0900 Same-thread follow-up verified in restarted browser preview: Math = Start; Reading = Start reading. Only the Reading label differs from the clean baseline.

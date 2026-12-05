@@ -1,0 +1,69 @@
+{
+  "before": {
+    "scoped_catalog": [
+      "codex_app",
+      "codex_apps",
+      "computer-use",
+      "cua_repl",
+      "node_repl",
+      "openaiDeveloperDocs",
+      "pilo"
+    ],
+    "client_settings": {
+      "model": "gpt-6.2-sol",
+      "modelProvider": "openai",
+      "reasoningEffort": "medium",
+      "approvalPolicy": "never"
+    },
+    "local_read_edit_verify": "Local check: 2"
+  },
+  "during": {
+    "scoped_catalog": [
+      "codex_app",
+      "codex_apps",
+      "computer-use",
+      "cua_repl",
+      "gate0_probe",
+      "node_repl",
+      "openaiDeveloperDocs",
+      "pilo"
+    ],
+    "client_settings": {
+      "model": "gpt-6.2-sol",
+      "modelProvider": "openai",
+      "reasoningEffort": "medium",
+      "approvalPolicy": "never"
+    },
+    "actual_tool_reply": {
+      "content": [
+        {
+          "type": "text",
+          "text": "gate0-ok"
+        }
+      ]
+    }
+  },
+  "after": {
+    "scoped_catalog": [
+      "codex_app",
+      "codex_apps",
+      "computer-use",
+      "cua_repl",
+      "node_repl",
+      "openaiDeveloperDocs",
+      "pilo"
+    ],
+    "client_settings": {
+      "model": "gpt-6.2-sol",
+      "modelProvider": "openai",
+      "reasoningEffort": "medium",
+      "approvalPolicy": "never"
+    },
+    "local_read_edit_verify": "Local check: 2"
+  },
+  "base_config": {
+    "sha256_before": "0cb86d685da2b469df4cb2c61df01cc958b2c3290889d5c93b8ff413defd4b23",
+    "sha256_after": "0cb86d685da2b469df4cb2c61df01cc958b2c3290889d5c93b8ff413defd4b23",
+    "unrelated_config_unchanged": true
+  }
+}

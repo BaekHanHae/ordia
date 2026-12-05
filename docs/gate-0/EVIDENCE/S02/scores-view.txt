@@ -1,0 +1,5 @@
+lesson   score
+reading  86
+math     81
+
+Mean: 83.5

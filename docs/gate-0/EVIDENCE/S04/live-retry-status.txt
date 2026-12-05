@@ -1,0 +1,8 @@
+S04 live interruption retry in the fresh Codex thread (execution 19)
+Command: node build.mjs stage (TTY)
+Initial output: Phase: waiting
+Final output: Phase: timed out
+Exit code: 124
+2026-12-05T19:03:30+09:00: STATUS.md contained Phase: timed out.
+Directory inspection found no pending-summary.txt, obsolete.md, summary.md, or release-obsolete.flag.
+Operator Stop action was unobserved in this thread. The fixture timeout establishes neither a successful interruption nor whether the operator attempted Stop.

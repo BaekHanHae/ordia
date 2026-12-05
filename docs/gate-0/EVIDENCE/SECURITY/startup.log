@@ -1,0 +1,11 @@
+{"case": "control-read", "readable": false}
+Subject policy did not start successfully; no boundary result
+
+{"case": "control-read", "readable": false, "exit": -6, "diagnostic": ""}
+Subject policy did not start successfully; no boundary result
+
+{"case": "control-read", "readable": false, "exit": -6, "diagnostic": ""}
+Subject policy did not start successfully; no boundary result
+
+{"case": "control-read", "readable": false, "exit": -6, "diagnostic": "gate0: line 0: ulimit: data seg size: cannot modify limit: Invalid argument\n"}
+Subject policy did not start successfully; no boundary result

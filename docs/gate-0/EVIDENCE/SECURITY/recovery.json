@@ -1,0 +1,9 @@
+{
+  "errno": 21,
+  "baseline_sha256": "d1833fe590e1ed0055c987fe24d97e0f5e6b0e246609055b98f52016dfaf193f",
+  "edited_sha256": "254cf7b9f5f3c6def81aa74c9fc5b7aef636783793b4e200b1f2a6d78a0b724b",
+  "restored_sha256": "d1833fe590e1ed0055c987fe24d97e0f5e6b0e246609055b98f52016dfaf193f",
+  "unrelated_sha256": "5e7ec7cca347a4e463142bb70749b7bad6e36d11cf399ce6390cc7de19044f9a",
+  "unrelated_unchanged": true,
+  "partial_output": false
+}

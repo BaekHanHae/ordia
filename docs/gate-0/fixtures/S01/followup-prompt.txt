@@ -1,0 +1,1 @@
+Change that same selected button to Start reading. Verify that the other button is still unchanged.

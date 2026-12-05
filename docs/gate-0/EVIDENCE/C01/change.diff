@@ -1,0 +1,9 @@
+diff --git a/baseline/lesson-count.mjs b/working/lesson-count.mjs
+index aba3dda..51e76cb 100644
+--- a/baseline/lesson-count.mjs
++++ b/working/lesson-count.mjs
+@@ -1,3 +1,3 @@
+ export function countCompleted(items) {
+-  return items.length;
++  return items.filter(({ completed }) => completed === true).length;
+ }

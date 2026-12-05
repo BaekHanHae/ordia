@@ -1,0 +1,5 @@
+Independent direct redirection after observed timeout; interrupt state was never simulated.
+Expected summary bytes verified.
+Timeout status and seeded edit preserved.
+No obsolete or staged output.
+Summary SHA-256: 8082ddec147823eefbf92581453b9447c3807be1bb632cf8fdb4af83380a077d

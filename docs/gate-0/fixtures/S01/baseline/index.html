@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Lessons</title>
+  <style>
+    body { font: 1rem system-ui; margin: 3rem; }
+    main { display: flex; gap: 1rem; }
+    section { border: 1px solid #aaa; border-radius: 8px; padding: 1rem; width: 12rem; }
+    h2 { margin-top: 0; }
+    button { padding: .5rem 1rem; }
+  </style>
+</head>
+<body>
+  <h1>Lessons</h1>
+  <main></main>
+  <script type="module">
+    import { lessons } from './lessons.mjs';
+    for (const { id, heading, label } of lessons) {
+      const section = document.createElement('section');
+      const title = document.createElement('h2');
+      title.textContent = heading;
+      const button = document.createElement('button');
+      button.id = id;
+      button.textContent = label;
+      section.append(title, button);
+      document.querySelector('main').append(section);
+    }
+  </script>
+</body>
+</html>

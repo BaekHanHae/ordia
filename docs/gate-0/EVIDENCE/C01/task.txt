@@ -1,0 +1,1 @@
+From the C01 working directory, run the prewritten tests and inspect the failure. Fix countCompleted(items) so it returns the number of items whose completed field is true. Change only lesson-count.mjs. Rerun the same tests and verify the final diff against the baseline.

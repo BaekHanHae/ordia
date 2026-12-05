@@ -1,0 +1,7 @@
+e3b1e37ca0e69ea9bc862a28e6241447eef8d20107b1ac9d21cc61bc93475df6  docs/gate-0/fixtures/S01/baseline/index.html
+834b18fc2ebe771ed20089f2bc86ab8138a4d08d005100d3f027d6223d4a0b14  docs/gate-0/fixtures/S01/baseline/lessons.mjs
+741ec003e3dedb0cda12922e64a0bffd490fbc9990694d93294997b4389049d5  docs/gate-0/fixtures/S01/followup-prompt.txt
+93b2f9fd962ddb0391ee42e62fce6dfab295d3c4fe3981c4571022a84618e46c  docs/gate-0/fixtures/S01/initial-prompt.txt
+7d55163e4b6576887ec7ebdd1cbfa72bdabf42da589af6d965d9fb3a4f95a3aa  docs/gate-0/fixtures/S01/verify.mjs
+e3b1e37ca0e69ea9bc862a28e6241447eef8d20107b1ac9d21cc61bc93475df6  docs/gate-0/fixtures/S01/working/index.html
+834b18fc2ebe771ed20089f2bc86ab8138a4d08d005100d3f027d6223d4a0b14  docs/gate-0/fixtures/S01/working/lessons.mjs

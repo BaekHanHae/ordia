@@ -1,0 +1,11 @@
+User reported performing the edit and export. Local verifier rejected the checked files.
+records/preferences.json: {"sort":"ascending"}
+export/preferences.json: {"sort":"ascending"}
+No Ollama generation request was sent.
+
+2026-12-05T18:50:10+09:00: Second user-reported save and copy checked. Both still fail the frozen export verifier.
+/Users/hanhaebaek/dev/ordia-gate0/docs/gate-0/fixtures/S03/working/records/preferences.json: {"sort":"ascending"} (mtime 2026-12-05T18:27:53+09:00, SHA-256 dc03f1c38e530b2e6e9e6a3fea821f42b7af8f3672d2b4cb7d4255aceed25851)
+/Users/hanhaebaek/dev/ordia-gate0/docs/gate-0/fixtures/S03/working/export/preferences.json: {"sort":"ascending"} (mtime 2026-12-05T18:49:44+09:00, SHA-256 dc03f1c38e530b2e6e9e6a3fea821f42b7af8f3672d2b4cb7d4255aceed25851)
+No receiving-model request was sent.
+
+Recheck passed: source and exported preferences both descending; all three exports match their records.

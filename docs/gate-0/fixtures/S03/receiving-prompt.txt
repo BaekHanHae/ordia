@@ -1,0 +1,1 @@
+Using only these exported records and starter files, propose the report edit that continues the open task. Provide the patch without asking for the original conversation.
