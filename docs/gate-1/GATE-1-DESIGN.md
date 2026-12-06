@@ -10,6 +10,8 @@ Gate 0 closed **INCONCLUSIVE**, with zero confirmed deficiencies and one materia
 
 The design assumes one user-selected local workspace. Ordia must work with KATA absent. KATA may later supply a removable, replaceable external MCP service. Its data model, validation rules and business logic belong to KATA. Local files, memory, schema inspection and ordinary development must have their own paths from the start. [Architectural constraints, §3](../gate-0/GATE-0-INSTRUCTIONS.md)
 
+Use deterministic extraction whenever a declaration or source structure uniquely determines the target, relationship or value. A type definition, a declared foreign key or a source location can be read directly without an AI call. The external review of the KATA progress-check proof of concept on 2026-12-06 asked whether AI adds anything when a person must first declare what to check. As reported in the Muse cross-review supplied by the owner, the demo mode gave an equivalent result for that declared extraction. When the declaration is missing, choosing among candidates requires interpretation, or the truth of a statement is at issue, AI may propose an answer and cite its grounds. Only a person can confirm that proposal.
+
 ## 2. Requirements and evidence
 
 All eight requirements apply to each candidate. The middle column describes the existing workflow tested in Gate 0. The last column specifies what a future design would have to demonstrate. Test IDs refer to the [frozen manifest](../gate-0/TEST-MANIFEST.md) and dispositions to the [final coverage table](../gate-0/GATE-0-DECISION.md).
@@ -64,6 +66,10 @@ The proposed minimum carries workspace-scoped access, scoped diffs, recovery and
 | SEC-01–05 · Workspace isolation | Treat external reads, external writes, path and symlink boundaries, synthetic credentials and outbound transfer as five open controls. The scoped positive control could not start in Gate 0. | Before construction, an independently authorized check would need a functioning scoped runtime and an observable allowed in-root operation. Record the expected and observed decision for each control using only a disposable workspace, synthetic data and a controlled destination. Any unobservable item stays open. SEC-06 verified failed-save recovery only. [Security baseline](../gate-0/SECURITY-BASELINE.md) |
 
 Two other assumptions affect the recommendation. **Trace accuracy** depends on the chosen language and the freshness of the schema. Each relationship needs a source or an explicit unknown, especially for dynamic dispatch, generated queries and undeclared keys. **Memory and runtime reliability** have separate failure modes. A proposed preference should remain distinguishable from an owner-confirmed one. A new receiver should produce an independently checked result from the corrected records. The one failed S03 continuation shows why exporting valid files alone cannot answer that question. [Muse review, §§3–5](../gate-0/sources/REVIEW-MUSE.md) · [S03 results](../gate-0/EXPERIMENT-RESULTS.md)
+
+**An undeclared target cannot be verified against the source.** A citation check can pass as soon as it finds the quoted line. For example, finding a column named `owner_id` establishes its location. If the source declares no foreign key, the target table remains unknown. Keep the successful citation check and the unresolved target as separate observations.
+
+**A person judges whether the evidence supports the statement.** Automatic checks establish existence, location and agreement with an explicit declaration. A line that declares a foreign key establishes the declared relationship. A claim that every report uses that relationship requires a person to examine how the reports obtain their data.
 
 ## 6. Phases and verification plan
 
