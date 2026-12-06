@@ -28,3 +28,7 @@ Submitted v1.0 candidate artifacts (SHA-256, AP-03 approved)
 
 - `EXPERIMENT-PROTOCOL.md` — `85eeb4127c0320628abb0bd122ad18232fcaa3f1c66b68c5dd9b66b4d23b09c3`
 - `TEST-MANIFEST.md` — `750dd1a0377066d2329601c413176ad863e300f341367d01c7fa38a8cec956e2`
+
+### AP-12 · 2026-12-06 · Owner override for Gate 1 design
+
+The owner explicitly changed the advancement rule to allow Gate 1 **design only** after the **INCONCLUSIVE** Gate 0 verdict. The verdict and its evidence stand as recorded on 2026-12-05. The owner carried three unresolved areas into the design as assumptions and risks: R02 live interruption, R07 recovery following a live interruption, and the unobservable SEC-01 through SEC-05 security controls. The owner authorized a design draft for review and retained approval of the design and any subsequent implementation. Authority: the owner's 2026-12-06 instruction, `SHEET-ORDIA-G1-DESIGN-1`, task 0.
