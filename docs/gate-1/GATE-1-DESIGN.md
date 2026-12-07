@@ -82,15 +82,46 @@ These are proposed phases after design approval. Each later activity needs owner
 | 3 · Portability and removal | Repeat a task from exported records in a fresh, separately approved receiving runtime. Check the expected output independently on fresh attempts. Repeat the local workflow before adding a neutral MCP service and after removing it. | Record receiver correctness separately from export integrity, and verify core behavior with KATA absent. Reassess the host choice only if the results identify an obstacle or the trial exceeds the owner's limits. |
 | 4 · Scope review | Compare the recorded costs and benefits with the owner's thresholds and review unresolved items. | Owner chooses whether to retain the existing workflow, approve a specific extension, compare another host or end the work. |
 
-## 7. Decisions reserved for the owner
+## 7. Decisions
 
-| Decision | What the owner needs to settle |
-| --- | --- |
-| First workflow and scope | Which representative project, language and schema format should define the first comparison? Which code-impact and table questions must the owner be able to answer from source? |
-| Candidate and fallback | Is the existing-tool route acceptable for the first comparison? Which observed handoff problem or maintenance cost would justify evaluating stock Theia or a custom shell? |
-| Memory authority | Which directories are searchable? Which records may the agent draft, and which corrections, promotions or deletions require personal confirmation? |
-| Stop and recovery | What latency is acceptable for acknowledging Stop? Which writes may finish at a safe boundary, and when must a conflicting recovery return to the owner? |
-| Security and portability | Which workspace and tool permissions, synthetic fixtures and receiving runtimes may a later trial use? Which missing observations would keep construction on hold? |
-| Efficiency and commitment | What improvement in active time or manual handoffs, at what correctness level, would justify continuing? What trial and maintenance budget is acceptable? |
+### 7.1 First workflow and scope
 
-Design approval, candidate selection and any subsequent implementation authorization are pending.
+**Owner decision · 2026-12-07**
+
+The representative project will be a new, synthetic business web app with a small scope, UI elements, call relationships and tables with declared foreign keys. KATA is excluded from the representative project because §1 requires Ordia to work without KATA. The language is TypeScript and the schema format is SQL DDL. The owner will answer three questions from the source.
+
+1. Where is this feature called?
+2. Which tables and columns does it read, and which key relationships are declared?
+3. Which relationships cannot be determined from the available material?
+
+### 7.2 Candidate and fallback
+
+**Owner decision · 2026-12-07**
+
+The combination of existing tools is the first comparison candidate. Proceed to a Theia comparison if, during the first comparison, a correctly selected target is lost **at least 3 times** when switching tools, or the manual time spent reselecting targets averages **more than 5 minutes per task**. Set the custom shell's maintenance cost ceiling from measurements after concrete obstacles have been observed in both the existing-tool and Theia routes.
+
+### 7.3 Memory authority
+
+**Owner decision · 2026-12-07**
+
+Limit search to the representative project folder and the memory records folder for decisions, open tasks and preferences. Set permissions by record type. The agent may draft a record and must cite its source. For a correction, the agent may propose the change. Applying it requires the owner's confirmation. Promotion and deletion each require the owner's confirmation. For every deletion, retain a record identifying what was deleted and the fact that it was deleted.
+
+### 7.4 Stop and recovery
+
+**Owner decision · 2026-12-07**
+
+The stop request, the runtime acknowledgement and the end of the existing task must each be observable. When Stop arrives, halt any write in progress before it finishes. The list of writes permitted to finish at a safe boundary starts empty. Add a write to that list only after measurement confirms its boundary. Limit recovery to the changes made by that run. If they overlap a user edit, show the diff and return the decision to the owner. Set the numerical limit for acceptable acknowledgement latency after running the R02 and R07 evaluation protocol and measuring the delay.
+
+### 7.5 Security and portability
+
+**Muse decision under delegation from the owner · 2026-12-07. If the owner reverses this decision, the owner's decision takes precedence.**
+
+Limit the first security evaluation to an isolated, disposable workspace, synthetic data and controlled destinations. Start with tool permissions limited to reads and writes inside the workspace. Keep outbound transfers and network access disabled. First observe an authorized operation inside the workspace, then assess each boundary control separately. Construction stays on hold if even one control remains unobserved. Partial observations cannot lift the hold. Evaluate portability by transferring only the essential records to a separately approved receiving runtime.
+
+### 7.6 Efficiency and commitment
+
+**Muse decision under delegation from the owner · 2026-12-07. If the owner reverses this decision, the owner's decision takes precedence.**
+
+Compare the candidate with the existing non-AI workflow on the same task. The accuracy floor requires correct target identification and **zero cases of marking an unknown as false**. Exclude any candidate that misses this floor from the time comparison. Continue only if active time falls by **at least 20%** relative to the existing non-AI workflow **and** the number of manual handoffs decreases. Keep the trial within the evaluation protocol's estimated budget of **4 executions and about 1 hour of active owner time**. Allow no new build or purchase costs during the comparison. Gate 0 results are excluded from the baseline.
+
+**Still open.** The numerical Stop latency limit and the custom shell's maintenance cost ceiling await the measurements specified above. The specific synthetic fixtures for the security trial remain open, and the receiving runtime still requires separate selection and approval. The ongoing maintenance budget, overall design approval, final architecture selection and any subsequent implementation authorization remain pending.
