@@ -52,12 +52,19 @@ The proposed minimum carries workspace-scoped access, scoped diffs, recovery and
 | R06 · Provider switch | Retain the export. Correct continuation remains open. | Keep workspace records independent of host chat storage. Verify a second receiver. | Own runtime adapters and handoff tests. Model output still needs verification. |
 | R07 · Recovery | Reuse verified diffs and save recovery. Test the live-stop boundary. | Connect edit and task events to staged changes. Test cancellation and restore. | Own staging, failure handling and preservation of concurrent edits. |
 | R08 · MCP lifecycle | Reuse the demonstrated session-scoped route. Check new views with MCP absent. | Verify registration, removal and core operation in the selected host. | Supply and maintain service discovery, scope and removal. |
-| Build and maintenance burden | Lowest expected initial effort. Main upkeep is selection and revision handoff across tools. | Intermediate. View extensions, runtime integration and compatibility across host releases need one owner's time. | Highest. Packaging, updates, navigation, cancellation and recovery all need an owner. |
+| Embedded terminal (separate stage) | Add an Ordia pane to the existing workflow. It displays the VT state and runs herdr. | If selected, host the same Ordia terminal pane in a Theia view. | If selected, host the pane directly in the workbench shell. |
+| Build and maintenance burden | Lowest expected initial effort for the two focused extensions. Ongoing work covers selection and revision handoff. The terminal stage adds renderer, font, window and herdr CLI upkeep. | Intermediate. Maintain the terminal renderer and its Theia view alongside the extensions and runtime integration as the host evolves. | Highest. Maintain the terminal renderer and window integration alongside shell packaging, updates, navigation, cancellation and recovery. |
 | Provider dependency | The current agent's control surface is a dependency. Keep durable state in files. | Host and agent extension APIs add dependencies. Subscription entitlement and runtime quality are unverified. | The shell can hide provider APIs, but each adapter binds the owner to those APIs and their changes. |
 
 **The recommended first candidate is the existing workflow with focused extensions.** Five requirements were satisfied in its tested scope. The owner can compare two specific additions against today's workflow and judge whether tracing a caller, opening its schema and finding the relevant decision takes less work. Stock Theia merits reconsideration if a correct selection repeatedly loses its target across tools or the transfer costs outweigh the time saved. A custom shell would require a demonstrated obstacle in both lighter routes and an owner-accepted maintenance budget. [Gate 0 coverage and friction](../gate-0/GATE-0-DECISION.md)
 
+**Embedded terminal.** Ordia will embed libghostty-vt 1.0 to parse terminal output and maintain the screen state. Ordia will implement the renderer, font handling and window integration that display that state. For agent sessions, herdr will run as a process inside the embedded pane. Ordia will use the herdr CLI to send prompts, read the session screen and relay the owner's approval decisions. [libghostty-vt overview](https://lib.ghostty.org/vt/index.html) · [herdr agent automation](https://herdr.dev/tui/docs/agent-automation/)
+
+Terminal integration has its own stage. The minimum comparison can begin under the conditions in §6 before the terminal is built. It covers the two focused extensions in §3 for tracing code changes to source and schema and for searching project files and memory together.
+
 ## 5. Assumptions and risks
+
+**Terminal API and rendering cost.** Ordia's Ghostty dependency is limited to libghostty-vt 1.0, released on 2026-11-06 under the MIT license with a stable C ABI. The full libghostty API, which includes the renderer, is still evolving and is outside the design. The VT core supplies cell and cursor state. Ordia must keep glyph rendering, font fallback and redraws on window resize correct as fonts and host windows change. That recurring work belongs to the terminal stage. [Release notes](https://lib.ghostty.org/vt/release-notes.html) · [Ghostty library scope](https://ghostty.org/docs/about) · [VT rendering guide](https://lib.ghostty.org/vt/guide-rendering.html)
 
 | Open area | Design treatment | Evidence needed to close it |
 | --- | --- | --- |
@@ -99,6 +106,8 @@ The representative project will be a new, synthetic business web app with a smal
 **Owner decision · 2026-12-07**
 
 The combination of existing tools is the first comparison candidate. Proceed to a Theia comparison if, during the first comparison, a correctly selected target is lost **at least 3 times** when switching tools, or the manual time spent reselecting targets averages **more than 5 minutes per task**. Set the custom shell's maintenance cost ceiling from measurements after concrete obstacles have been observed in both the existing-tool and Theia routes.
+
+The owner selected an embedded terminal for a separate integration stage. Ordia will embed libghostty-vt 1.0 as the terminal core and run herdr inside the pane as the agent-session process. The integration boundary with herdr is its CLI.
 
 ### 7.3 Memory authority
 
