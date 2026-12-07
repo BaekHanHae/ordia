@@ -1,12 +1,14 @@
-# Ordia Gate 1 design draft
+# Ordia Gate 1 design
 
-2026-12-06 · For owner review · Design only
+**Final design approval · 2026-12-07 · Approved by the owner**
+
+The owner approved the two focused extensions in §3 (code-impact tracing from source to schema, and unified search across project files and memory), all six decisions in §7 (decisions 1–4 by the owner and 5–6 by Muse under the owner's delegation), and a separate stage for the embedded terminal using libghostty-vt 1.0 and the herdr CLI.
 
 ## 1. Purpose and premises
 
 Ordia's primary objective is to save one developer time on everyday work. On 2026-12-05 the owner explained that delegating development to AI meant they were reading less code. They want to see what a change affects and understand the structure of the tables involved. A useful workspace lets them start from something on screen, follow it into the source, see the relevant table structure at a glance, and check the agent's account against those sources. This clarification comes from the owner's Gate 1 sheet, `SHEET-ORDIA-G1-DESIGN-1`. Personal use sets the scope. Enterprise tenancy and administration fall outside it. [Original proposal, §§1–2](../gate-0/sources/PROPOSAL.md) · [Gate 0 objectives and requirements](../gate-0/GATE-0-INSTRUCTIONS.md)
 
-Gate 0 closed **INCONCLUSIVE**, with zero confirmed deficiencies and one material-friction scenario out of four. The owner opened design by an explicit rule change on 2026-12-06. The draft carries the evidence limits forward. Architecture selection and authorization to build remain owner decisions. [Gate 0 decision](../gate-0/GATE-0-DECISION.md) · [Approval log, AP-12](../gate-0/APPROVAL-LOG.md)
+Gate 0's verdict remains **INCONCLUSIVE** after design approval, with zero confirmed deficiencies and one material-friction scenario out of four. The owner opened design by an explicit rule change on 2026-12-06. Live interruption (R02), recovery after interruption (R07) and the five workspace controls (SEC-01–05) remain unassessed risks under §5. Architecture selection and authorization to build remain owner decisions. [Gate 0 decision](../gate-0/GATE-0-DECISION.md) · [Approval log, AP-12](../gate-0/APPROVAL-LOG.md)
 
 The design assumes one user-selected local workspace. Ordia must work with KATA absent. KATA may later supply a removable, replaceable external MCP service. Its data model, validation rules and business logic belong to KATA. Local files, memory, schema inspection and ordinary development must have their own paths from the start. [Architectural constraints, §3](../gate-0/GATE-0-INSTRUCTIONS.md)
 
@@ -119,7 +121,9 @@ Limit search to the representative project folder and the memory records folder 
 
 **Owner decision · 2026-12-07**
 
-The stop request, the runtime acknowledgement and the end of the existing task must each be observable. When Stop arrives, halt any write in progress before it finishes. The list of writes permitted to finish at a safe boundary starts empty. Add a write to that list only after measurement confirms its boundary. Limit recovery to the changes made by that run. If they overlap a user edit, show the diff and return the decision to the owner. Set the numerical limit for acceptable acknowledgement latency after running the R02 and R07 evaluation protocol and measuring the delay.
+The stop request, the runtime acknowledgement and the end of the existing task must each be observable. When Stop arrives, halt any write in progress before it finishes. The list of writes permitted to finish at a safe boundary starts empty. Add a write to that list only after measurement confirms its boundary. Limit recovery to the changes made by that run. If they overlap a user edit, show the diff and return the decision to the owner.
+
+The first R02 run is a measurement run. Before it starts, record a provisional numerical threshold for the time from the stop request to the runtime acknowledgement and label it a **hypothesis**. The owner sets the binding latency limit after reviewing the measured result. That limit applies prospectively. [Evaluation protocol §1](GATE-1-EVAL-PROTOCOL.md#1-scope-roles-and-common-record)
 
 ### 7.5 Security and portability
 
@@ -133,4 +137,4 @@ Limit the first security evaluation to an isolated, disposable workspace, synthe
 
 Compare the candidate with the existing non-AI workflow on the same task. The accuracy floor requires correct target identification and **zero cases of marking an unknown as false**. Exclude any candidate that misses this floor from the time comparison. Continue only if active time falls by **at least 20%** relative to the existing non-AI workflow **and** the number of manual handoffs decreases. Keep the trial within the evaluation protocol's estimated budget of **4 executions and about 1 hour of active owner time**. Allow no new build or purchase costs during the comparison. Gate 0 results are excluded from the baseline.
 
-**Still open.** The numerical Stop latency limit and the custom shell's maintenance cost ceiling await the measurements specified above. The specific synthetic fixtures for the security trial remain open, and the receiving runtime still requires separate selection and approval. The ongoing maintenance budget, overall design approval, final architecture selection and any subsequent implementation authorization remain pending.
+**Still open.** The numerical Stop latency limit and the custom shell's maintenance cost ceiling await the measurements specified above. The specific synthetic fixtures for the security trial remain open, and the receiving runtime still requires separate selection and approval. The ongoing maintenance budget, final architecture selection and any subsequent implementation authorization remain pending.
