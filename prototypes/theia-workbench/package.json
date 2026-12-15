@@ -1,0 +1,40 @@
+{
+  "dependencies": {
+    "@theia/core": "1.78.0",
+    "@theia/editor": "1.78.0",
+    "@theia/filesystem": "1.78.0",
+    "@theia/markers": "1.78.0",
+    "@theia/messages": "1.78.0",
+    "@theia/monaco": "1.78.0",
+    "@theia/navigator": "1.78.0",
+    "@theia/outline-view": "1.78.0",
+    "@theia/output": "1.78.0",
+    "@theia/plugin-ext-vscode": "1.78.0",
+    "@theia/preferences": "1.78.0",
+    "@theia/process": "1.78.0",
+    "@theia/search-in-workspace": "1.78.0",
+    "@theia/terminal": "1.78.0",
+    "@theia/vsx-registry": "1.78.0",
+    "@theia/workspace": "1.78.0",
+    "ordia-theia": "file:./ordia-theia"
+  },
+  "devDependencies": {
+    "@theia/cli": "1.78.0"
+  },
+  "name": "theia-browser-try",
+  "private": true,
+  "scripts": {
+    "prepare": "theia build",
+    "start": "theia start --hostname=127.0.0.1 --port=3000"
+  },
+  "theia": {
+    "frontend": {
+      "config": {
+        "applicationName": "Ordia",
+        "defaultTheme": "ordia-ink"
+      }
+    },
+    "target": "browser"
+  },
+  "version": "0.1.0"
+}

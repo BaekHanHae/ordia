@@ -1,0 +1,20 @@
+{
+  "name": "ordia-theia",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "theiaExtensions": [
+    {
+      "frontend": "lib/browser/ordia-frontend-module",
+      "backend": "lib/node/ordia-backend-module"
+    }
+  ],
+  "dependencies": {
+    "@theia/core": "1.78.0",
+    "@theia/monaco": "1.78.0",
+    "react": "^19.3.1"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && cp src/browser/style.css lib/browser/style.css"
+  }
+}

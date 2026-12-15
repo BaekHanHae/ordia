@@ -1,0 +1,353 @@
+.lm-TabBar-tabIcon.ordia-icon {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M2 4h16M2 10h16M2 16h16' stroke='%234b0fa8' stroke-width='1.5'/%3E%3Cpath d='M4 2v16M8 2v16M12 2v16M16 2v16' stroke='%23f5c33b' stroke-width='2'/%3E%3Cpath d='M8 2v16' stroke='%23f4934d' stroke-width='2'/%3E%3Cpath d='M12 2v16' stroke='%23f2635f' stroke-width='2'/%3E%3C/svg%3E") !important;
+  background-size: 24px 24px;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 24px;
+  height: 24px;
+}
+.ordia-root { color: var(--theia-foreground); background: var(--theia-editor-background); padding: 12px; min-height: 100%; box-sizing: border-box; font-size: 16px; line-height: 1.55; }
+.ordia-root section { border-top: 1px solid var(--theia-panel-border); padding: 10px 0 14px; }
+.ordia-root h3, .ordia-root h4 { margin: 3px 0 9px; }
+.ordia-header { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding-bottom: 12px; }
+.ordia-mark { width: 38px; height: 38px; flex: none; }
+.ordia-brand { font-size: 22px; font-weight: 700; }
+.ordia-header > div { flex: 1 1 120px; min-width: 0; }
+.ordia-connected, .ordia-disconnected, .ordia-header button { white-space: nowrap; }
+.ordia-tagline { white-space: normal; color: var(--theia-descriptionForeground); font-size: 13px; }
+.ordia-connected { color: var(--theia-success-foreground, #62C48D); margin-left: auto; }
+.ordia-disconnected { color: var(--theia-errorForeground, #E56B6B); margin-left: auto; }
+.ordia-root button, .ordia-root input, .ordia-root select, .ordia-root textarea { color: var(--theia-input-foreground); background: var(--theia-input-background); border: 1px solid var(--theia-input-border, var(--theia-panel-border)); border-radius: 2px; padding: 5px 7px; font: inherit; box-sizing: border-box; }
+.ordia-root button { cursor: pointer; }
+.ordia-root textarea { width: 100%; min-height: 62px; resize: vertical; margin: 8px 0; }
+.ordia-row, .ordia-search, .ordia-actions { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.ordia-row select { flex: 1; min-width: 90px; }
+.ordia-columns { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; }
+.ordia-file-list button { display: block; overflow-wrap: anywhere; }
+.ordia-note { font-size: 13px; color: var(--theia-descriptionForeground); }
+.ordia-root .ordia-link, .ordia-root .ordia-result { border: 0 !important; background: transparent !important; color: var(--theia-textLink-foreground); padding: 3px 0 !important; text-align: left; }
+.ordia-checks { display: flex; flex-direction: column; gap: 4px; margin-top: 8px; }
+.ordia-checks label, .ordia-connection label, .ordia-a2ui label { display: flex; gap: 6px; align-items: center; margin: 5px 0; }
+.ordia-connection { margin-bottom: 10px; border-bottom: 1px solid var(--theia-panel-border); padding-bottom: 8px; }
+.ordia-connection input { flex: 1; min-width: 0; }
+.ordia-error { background: var(--theia-inputValidation-errorBackground, #55252a); color: var(--theia-errorForeground, #ff9b9b); padding: 7px; margin-bottom: 9px; }
+.ordia-error button { float: right; border: 0; background: transparent; }
+.ordia-run, .ordia-question, .ordia-answer { display: block; text-align: left; width: 100%; margin: 4px 0; }
+.ordia-status { font-size: 12px; padding: 2px 4px; border-radius: 2px; background: var(--theia-badge-background); }
+.ordia-detail, .ordia-question-detail, .ordia-file { margin-top: 8px; padding: 8px; border: 1px solid var(--theia-panel-border); }
+.ordia-event, .ordia-diff { padding: 5px 0; border-top: 1px solid var(--theia-panel-border); overflow-wrap: anywhere; }
+.ordia-diff em { margin-left: 6px; color: var(--theia-descriptionForeground); }
+.ordia-root pre { white-space: pre-wrap; overflow-wrap: anywhere; max-height: 260px; overflow: auto; background: var(--theia-textCodeBlock-background); padding: 6px; }
+.ordia-confirm { background: #E5A33C !important; color: #111 !important; border-color: #E5A33C !important; }
+.ordia-stop { color: var(--theia-errorForeground, #E56B6B) !important; border-color: var(--theia-errorForeground, #E56B6B) !important; }
+.ordia-answer small, .ordia-notice { display: block; color: var(--theia-descriptionForeground); overflow-wrap: anywhere; }
+.ordia-copy { margin-left: 8px; }
+.ordia-question { display: flex; justify-content: space-between; }
+.ordia-result { display: block; width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ordia-a2ui { display: flex; gap: 8px; }
+.ordia-column { flex-direction: column; }
+.ordia-row { flex-direction: row; }
+.ordia-a2ui select, .ordia-a2ui input:not([type=checkbox]):not([type=range]) { flex: 1; }
+
+/* Ordia Ink theme variables. !important because Monaco rewrites the
+   inline --theia-* variables on theme change. Amber is deliberately
+   absent: it is reserved for the confirm action only. */
+body.ordia-ink-theme {
+  --theia-editor-background: #101624 !important;
+  --theia-editor-foreground: #F1F5FF !important;
+  --theia-sideBar-background: #182236 !important;
+  --theia-sideBar-foreground: #F1F5FF !important;
+  --theia-activityBar-background: #101624 !important;
+  --theia-activityBar-foreground: #F1F5FF !important;
+  --theia-activityBar-inactiveForeground: #5A6482 !important;
+  --theia-statusBar-background: #182236 !important;
+  --theia-statusBar-foreground: #F1F5FF !important;
+  --theia-panel-background: #182236 !important;
+  --theia-titleBar-activeBackground: #101624 !important;
+  --theia-titleBar-activeForeground: #F1F5FF !important;
+  --theia-foreground: #F1F5FF !important;
+  --theia-descriptionForeground: #A8B0C4 !important;
+  --theia-textLink-foreground: #A0D3FF !important;
+  --theia-focusBorder: #A0D3FF !important;
+  --theia-input-background: #263550 !important;
+  --theia-input-foreground: #F1F5FF !important;
+  --theia-input-border: #343B57 !important;
+  --theia-button-background: #2E3A6E !important;
+  --theia-button-foreground: #F1F5FF !important;
+  --theia-button-hoverBackground: #3A4A8A !important;
+  --theia-badge-background: #263550 !important;
+  --theia-badge-foreground: #F1F5FF !important;
+  --theia-list-hoverBackground: #263550 !important;
+  --theia-list-activeSelectionBackground: #2E3A6E !important;
+  --theia-list-activeSelectionForeground: #F1F5FF !important;
+  --theia-tab-activeBackground: #101624 !important;
+  --theia-tab-inactiveBackground: #182236 !important;
+  --theia-editorGroupHeader-tabsBackground: #182236 !important;
+  --theia-panel-border: #2A3049 !important;
+  --theia-sideBar-border: #2A3049 !important;
+  --theia-activityBar-border: #2A3049 !important;
+  --theia-errorForeground: #E56B6B !important;
+}
+.ordia-chat-tabs { display: flex; flex-wrap: wrap; gap: 4px; margin: 6px 0; }
+.ordia-tab { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; opacity: .75; }
+.ordia-tab-on { opacity: 1; outline: 1px solid var(--theia-focusBorder); }
+.ordia-chat { display: flex; flex-direction: column; gap: 8px; margin: 8px 0; }
+.ordia-msg { padding: 8px 10px; border-radius: 10px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.ordia-msg-user { background: var(--theia-button-background); color: var(--theia-button-foreground); align-self: flex-end; max-width: 92%; }
+.ordia-msg-agent { background: var(--theia-input-background); align-self: flex-start; max-width: 96%; }
+.ordia-quote { margin-left: 8px; font-size: 13px; padding: 1px 6px; }
+.ordia-events summary { cursor: pointer; color: var(--theia-descriptionForeground); font-size: 14px; }
+
+.ordia-root textarea, .ordia-root input, .ordia-root select, .ordia-root button { font-size: 15px; }
+.ordia-msg { padding: 10px 12px; }
+
+/* Ordia Glass: translucent controls, opaque reading surfaces. */
+body.ordia-ink-theme {
+  --ordia-glass: #36588242;
+  --ordia-line: #b9d6ff45;
+  --ordia-filter: blur(24px) saturate(155%);
+}
+body.ordia-ink-theme.ordia-glass-solid { --ordia-glass: #253351; --ordia-filter: none; }
+@media (prefers-reduced-transparency: reduce) {
+  body.ordia-ink-theme { --ordia-glass: #253351; --ordia-filter: none; }
+}
+@media (prefers-contrast: more) {
+  body.ordia-ink-theme { --ordia-glass: #202e46; --ordia-filter: none; --ordia-line: #cce3ff; }
+}
+.ordia-root { padding: clamp(12px,2vw,24px); }
+.ordia-root > :not(.ordia-layout-controls) { max-width: 870px; margin-left: auto; margin-right: auto; }
+.ordia-glass-bar { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; padding: 8px;
+  background: var(--ordia-glass, var(--theia-sideBar-background)); border: 1px solid var(--ordia-line, var(--theia-panel-border));
+  backdrop-filter: var(--ordia-filter, none); border-radius: 13px; box-shadow: inset 0 1px #e3eeff22; }
+.ordia-layout-controls { margin-bottom: 18px; }
+.ordia-root .ordia-layout-controls button, .ordia-review-content button { border-radius: 9px; padding: 5px 9px; font-size: 13px; }
+.ordia-command { flex: 1 1 115px; text-align: left; }
+.ordia-root textarea { border-radius: 12px; padding: 12px; }
+.ordia-root .ordia-tab { border-radius: 10px; }
+.ordia-root .ordia-msg-agent { background: var(--theia-sideBar-background); }
+.ordia-secondary { padding: 9px 0; border-top: 1px solid var(--theia-panel-border); }
+.ordia-root summary { cursor: pointer; }
+.ordia-root button:focus-visible, .ordia-review-content button:focus-visible { outline: 2px solid var(--theia-focusBorder); outline-offset: 2px; }
+.ordia-review-widget { min-width: 245px; }
+.ordia-review-content { display: flex; flex-direction: column; height: 100%; min-height: 0; overflow: auto;
+  background: var(--theia-editor-background); color: var(--theia-editor-foreground); padding: 9px; box-sizing: border-box; font-size: 13px; }
+.ordia-review-content button { background: var(--theia-input-background); color: var(--theia-input-foreground);
+  border: 1px solid var(--ordia-line, var(--theia-panel-border)); cursor: pointer; }
+.ordia-review-content button[aria-pressed=true] { color: var(--theia-focusBorder); border-color: var(--theia-focusBorder); }
+.ordia-review-bar span { flex: 1 0 auto; color: var(--theia-descriptionForeground); }
+.ordia-review-files { display: flex; flex-wrap: wrap; gap: 5px; padding: 7px 0; }
+.ordia-review-files button { max-width: 100%; overflow-wrap: anywhere; }
+.ordia-review-split { flex: 1; min-height: 0; display: grid; grid-template-rows: minmax(0, 3fr) minmax(95px, 2fr); gap: 8px; }
+.ordia-review-source, .ordia-review-lower { overflow: auto; background: var(--theia-sideBar-background);
+  border: 1px solid var(--theia-panel-border); border-radius: 10px; padding: 9px; }
+.ordia-review-source h3,.ordia-review-source h4 { margin-block: 5px; overflow-wrap: anywhere; }
+.ordia-review-content pre { background: var(--theia-editor-background); padding: 9px; border-radius: 6px; overflow: auto; user-select: text; }
+.ordia-review-content p { overflow-wrap: anywhere; }
+
+/* Workbench chrome. The nav belongs to Theia's top strip, not to chat. */
+body.ordia-ink-theme #theia-top-panel {
+  align-items: center; padding: 4px 10px; min-height: 39px;
+  background: linear-gradient(115deg,#253553,#141d2e 54%,#252941);
+  border-bottom-color: var(--ordia-line);
+}
+body.ordia-ink-theme.ordia-glass-solid #theia-top-panel { background: #202c42; }
+#ordia-navigation { flex: 1; min-width: 0; margin-left: auto; }
+.ordia-nav-inner { display: flex; align-items: center; justify-content: flex-end; gap: 6px; white-space: nowrap; }
+.ordia-nav-inner button {
+  color: var(--theia-foreground); cursor: pointer; font: inherit;
+  border: 1px solid var(--ordia-line, var(--theia-panel-border)); border-radius: 999px;
+  padding: 3px 8px; background: var(--ordia-glass, var(--theia-input-background));
+}
+.ordia-nav-inner button:focus-visible { outline: 2px solid var(--theia-focusBorder); }
+.ordia-nav-inner .ordia-nav-search { flex: 0 1 235px; text-align: left; }
+.ordia-nav-brand { display: flex; align-items: center; gap: 4px; font-weight: 700; margin-left: 9px; }
+.ordia-nav-brand .ordia-mark { width: 17px; height: 17px; }
+.ordia-nav-status span { color: #f0a49c; }
+.ordia-nav-status[data-connected=true] span { color: #8ce0bc; }
+@media(max-width: 770px){.ordia-nav-search span,.ordia-nav-brand span {display:none}.ordia-nav-inner .ordia-nav-search {flex:0 0 auto}.ordia-nav-brand{margin-left:1px}}
+@media(max-width: 580px){.ordia-nav-inner .ordia-nav-icon:nth-of-type(3),.ordia-nav-inner .ordia-nav-icon:nth-of-type(4){display:none}}
+.ordia-conversation { position: relative; display: flex; flex-direction: column; height: 100%; min-height: 0; padding: 0; overflow: hidden; }
+.ordia-conversation > .ordia-chat-screen {
+  width: 100%; max-width: none; flex: 1; min-height: 0; display: flex;
+  flex-direction: column; border: 0; padding: 0; margin: 0;
+}
+.ordia-thread-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  padding: 12px clamp(12px, 4%, 28px); border-bottom: 1px solid var(--theia-panel-border); }
+.ordia-thread-picker { position: relative; min-width: 0; }
+.ordia-thread-picker summary { font-size: 14px; font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; list-style: none; }
+.ordia-thread-list { position: absolute; z-index: 3; top: 31px; left: 0; display: grid; gap: 4px; min-width: 190px;
+  max-width: 290px; max-height: 40vh; overflow: auto; padding: 8px; border-radius: 13px;
+  border: 1px solid var(--theia-panel-border); background: var(--theia-sideBar-background);
+}
+.ordia-thread-list button { white-space: normal; text-align: left; }
+.ordia-thread-list button[aria-current=true] { border-color: var(--theia-focusBorder); }
+.ordia-thread-bar .ordia-new-chat { border-radius: 999px; font-size: 13px; white-space: nowrap; }
+.ordia-chat-scroller { flex: 1; min-height: 0; overflow: auto; display: flex; flex-direction: column; }
+.ordia-chat-scroller .ordia-chat { width: min(100%, 790px); margin: 0 auto; padding: 14px clamp(12px, 4%, 30px); }
+.ordia-turn { display: flex; flex-direction: column; gap: 9px; min-width: 0; }
+.ordia-chat .ordia-msg-user { border-radius: 19px 19px 5px 19px; margin-top: 10px; }
+.ordia-chat .ordia-msg-agent { border-radius: 5px 19px 19px 19px; }
+.ordia-welcome { margin: auto; text-align: center; padding: 25px 14px; }
+.ordia-welcome h1 { margin: 6px 0; font-size: clamp(23px, 2.9vw, 37px); letter-spacing: -.045em; line-height: 1.3; }
+.ordia-welcome p,.ordia-composer-project,.ordia-composer-note { color: var(--theia-descriptionForeground); }
+.ordia-welcome-kicker { color: var(--theia-focusBorder); font: 680 10px/1.5 system-ui,sans-serif; letter-spacing: .17em; }
+.ordia-composer-wrap { flex: 0 0 auto; width: min(100%, 790px); margin: 0 auto; padding: 10px clamp(10px,4%,28px) 15px; box-sizing: border-box; }
+.ordia-composer-card { background: var(--theia-sideBar-background); border: 1px solid var(--ordia-line,var(--theia-panel-border)); border-radius: 20px; padding: 8px 10px; }
+.ordia-composer-card textarea { flex:1 1 auto; width:0; min-width:0; margin:0; padding:7px 6px; min-height:36px; max-height:26vh; border:0; background:transparent; box-sizing:border-box; field-sizing:content; resize:none; }
+.ordia-composer-actions { display: flex; align-items: center; gap: 7px; padding: 0; }
+.ordia-composer-actions button { border-radius: 999px; font-size: 12px; }
+.ordia-composer-actions .ordia-composer-add { flex:0 0 30px; height:30px; padding:0; font-size:19px; }
+.ordia-composer-context { display:inline-block; margin:3px 6px 0; }
+.ordia-composer-actions .ordia-send { flex: 0 0 30px; height: 30px; padding: 0; font-size: 18px; font-weight: 700; color: #10213b; background: #b5ddff; }
+.ordia-composer-actions .ordia-send:disabled { opacity: .5; cursor: default; }
+.ordia-composer-project { font-size: 12px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ordia-composer-note { margin: 4px 0 0; font-size: 11px; text-align: center; }
+.ordia-web-note { color: #fbd589; font-size: 12px; }
+.ordia-conversation .ordia-settings-sheet {
+  position: absolute; z-index: 5; inset: 52px 12px auto auto; width: min(440px, calc(100% - 24px));
+  max-height: calc(100% - 115px); overflow: auto; box-sizing: border-box; padding: 13px;
+  background: var(--theia-sideBar-background); border: 1px solid var(--ordia-line,var(--theia-panel-border)); border-radius: 15px;
+  box-shadow: 0 16px 40px #0008;
+}
+.ordia-settings-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+.ordia-settings-sheet .ordia-row { gap: 6px 10px; padding-bottom: 7px; }
+.ordia-review-content { overflow: hidden; }
+.ordia-view-body { flex:1; min-height:0; display:flex; flex-direction:column; gap:8px; }
+#theia-left-right-split-panel > .lm-SplitPanel-handle[role=separator]:not(.sash-hidden) { width: 9px !important; transform: translateX(-4px); cursor: col-resize; }
+#theia-left-right-split-panel > .lm-SplitPanel-handle[role=separator]:not(.sash-hidden)::after {
+  content:""; position:absolute; inset:0 auto 0 calc(50% - 1px); width:2px;
+  background:var(--theia-panel-border);
+}
+#theia-left-right-split-panel > .lm-SplitPanel-handle[role=separator]:not(.sash-hidden):is(:hover,:focus-visible)::after {
+  background:var(--theia-focusBorder);
+}
+
+/* One global row: brand at the leading edge, palette at the window center. */
+#theia-top-panel:has(#ordia-navigation) { position:relative; align-items:center; min-height:36px; }
+#theia-top-panel #ordia-navigation, #ordia-navigation .ordia-nav-inner { display:contents; }
+#ordia-navigation .ordia-nav-brand { order:-10; margin:0 10px 0 8px; gap:5px; }
+#ordia-navigation .ordia-nav-search { position:absolute; z-index:1; left:50%; transform:translateX(-50%);
+  width:clamp(96px,21%,278px); text-align:left; padding-inline:10px; }
+#ordia-navigation .ordia-nav-tools { display:flex; gap:5px; align-items:center; margin:0 8px 0 auto; order:10; }
+@media(max-width:920px) and (min-width:701px) { #ordia-navigation .ordia-nav-search { width:120px; } }
+@media(max-width:700px) {
+  #ordia-navigation .ordia-nav-search { width:36px; text-align:center; padding-inline:2px; }
+  #ordia-navigation .ordia-nav-search span, #ordia-navigation .ordia-nav-brand span { display:none; }
+  #ordia-navigation .ordia-nav-tools { gap:2px; }
+}
+
+.ordia-conversation > .ordia-agent-workspace { width:100%; max-width:none; min-height:0; flex:1; display:flex; flex-direction:column; margin:0; }
+.ordia-agentbar { display:flex; flex:0 0 auto; align-items:center; gap:5px; padding:5px 10px;
+  min-width:0; background:var(--theia-sideBar-background); border-bottom:1px solid var(--theia-panel-border); }
+.ordia-agent-tabstrip { min-width:0; display:flex; align-items:center; gap:3px; overflow-x:auto; scrollbar-width:thin; }
+.ordia-agent-tab { flex:none; display:flex; align-items:center; border-radius:8px; border:1px solid transparent; }
+.ordia-agent-tab[data-active=true] { background:var(--theia-input-background); border-color:var(--theia-focusBorder); }
+.ordia-agentbar button,.ordia-agent-add summary { padding:3px 7px; font-size:12px; border-radius:7px; border:1px solid transparent;
+  background:transparent; cursor:pointer; white-space:nowrap; }
+.ordia-agent-tab button { display:flex; gap:6px; align-items:center; }
+.ordia-agent-tab .ordia-agent-close { padding:1px 5px; }
+.ordia-agent-add { position:relative; flex:none; }
+.ordia-agent-add summary { list-style:none; font-size:15px; }
+.ordia-agent-options { position:absolute; z-index:6; top:30px; left:0; min-width:130px; padding:6px; border-radius:10px;
+  border:1px solid var(--theia-panel-border); background:var(--theia-sideBar-background); box-shadow:0 7px 20px #0004; }
+.ordia-agent-options button { display:flex; width:100%; gap:6px; align-items:center; text-align:left; }
+.ordia-agent-options p { margin:3px; white-space:nowrap; font-size:12px; }
+.ordia-agent-layout { display:flex; margin-left:auto; padding-left:5px; gap:2px; flex:none; }
+.ordia-chat-fold { flex:none; }
+#theia-app-shell[data-ordia-chat-folded] #ordia-panel { visibility:hidden; }
+.ordia-agent-layout button[aria-pressed=true],.ordia-agentbar button:hover,.ordia-agent-add summary:hover {
+  background:var(--theia-input-background); border-color:var(--theia-focusBorder); }
+.ordia-agent-layout button span + span { margin-left:3px; }
+.ordia-agent-dot { display:inline-block; width:7px; height:7px; border-radius:50%; flex:0 0 auto; background:#4c89d1; }
+.ordia-agent-dot.peach { background:#ce764f; } .ordia-agent-dot.violet { background:#9568c9; } .ordia-agent-dot.mint { background:#3f9e79; }
+.ordia-agent-grid { min-height:0; flex:1; display:grid; grid-template-columns:minmax(0,1fr); grid-template-rows:minmax(0,1fr); }
+.ordia-layout-grid,.ordia-layout-columns { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.ordia-layout-grid,.ordia-layout-rows { grid-template-rows:repeat(2,minmax(0,1fr)); }
+.ordia-agent-grid:not(.ordia-layout-single) { gap:1px; background:var(--theia-panel-border); }
+.ordia-conversation .ordia-agent-pane,.ordia-agent-empty { min-height:0; min-width:0; padding:0; border:0; display:flex; flex-direction:column;
+  overflow:hidden; background:var(--theia-editor-background); }
+.ordia-agent-pane > .ordia-chat-screen { flex:1; min-height:0; display:flex; flex-direction:column; padding:0; border:0; }
+.ordia-pane-heading { background:var(--theia-sideBar-background); display:flex; gap:6px; align-items:center; padding:5px 10px;
+  border-bottom:1px solid var(--theia-panel-border); font-size:12px; }
+.ordia-pane-heading span { margin-left:auto; color:var(--theia-descriptionForeground); }
+.ordia-agent-unavailable,.ordia-agent-empty { margin:auto; text-align:center; align-items:center; justify-content:center; padding:12px; }
+.ordia-agent-unavailable > i { width:12px; height:12px; }
+.ordia-agent-unavailable h2 { font-size:22px; margin:3px 0; }
+.ordia-agent-unavailable p { margin:0 0 4px; }
+.ordia-agent-unavailable small,.ordia-agent-empty { color:var(--theia-descriptionForeground); }
+.ordia-agent-workspace .ordia-layout-grid .ordia-composer-wrap,.ordia-agent-workspace .ordia-layout-rows .ordia-composer-wrap { padding-block:4px 6px; }
+.ordia-agent-workspace .ordia-layout-grid textarea,.ordia-agent-workspace .ordia-layout-rows textarea { min-height:36px; }
+/* The native "Agents" container tab stays available beside real editors. When it is
+   the only title, its in-content agent tabs replace that otherwise redundant row. */
+@supports selector(:has(*)) {
+  .ordia-agentbar { container-type:inline-size; }
+  @container (max-width:520px) { .ordia-layout-label { display:none; } }
+}
+
+.ordia-view-tabs,.ordia-browser-form,.ordia-document-actions { display:flex; align-items:center; gap:5px; flex-wrap:wrap; }
+.ordia-view-tabs button { flex:1; }
+.ordia-view-pane,.ordia-result-body,.ordia-browser-view,.ordia-document-view {
+  flex:1; min-height:0; display:flex; flex-direction:column; overflow:auto;
+}
+.ordia-browser-form input { min-width:95px; flex:1; min-height:28px; padding:3px 6px; box-sizing:border-box;
+  color:var(--theia-input-foreground); background:var(--theia-input-background); border:1px solid var(--theia-panel-border); border-radius:7px; }
+.ordia-browser-frame { width:100%; min-height:80px; flex:1; background:white;
+  border:1px solid var(--theia-panel-border); border-radius:8px; box-sizing:border-box; }
+.ordia-view-empty { margin:auto; padding:12px 6px; text-align:center; color:var(--theia-descriptionForeground); }
+.ordia-view-empty h3,.ordia-document-content h3 { margin:4px 0; }
+.ordia-document-content { flex:1; min-height:0; overflow:auto; }
+.ordia-document-content pre { white-space:pre-wrap; overflow-wrap:anywhere; }
+.ordia-view-note { color:var(--theia-descriptionForeground); font-size:11px; }
+.ordia-view-alert { color:var(--theia-errorForeground); }
+.ordia-review-no-files { grid-template-rows:minmax(0,2fr) minmax(80px,1fr); }
+.ordia-result-body pre { white-space:pre-wrap; overflow-wrap:anywhere; }
+
+.ordia-explorer-rail-toggle {
+  width:100%; min-height:32px; margin:0; padding:0; border:0;
+  display:grid; place-items:center; color:var(--theia-activityBar-inactiveForeground);
+  background:transparent; cursor:pointer; font-size:16px;
+}
+.ordia-explorer-rail-toggle:hover,.ordia-explorer-rail-toggle:focus-visible {
+  color:var(--theia-activityBar-foreground); background:var(--theia-activityBar-activeBackground);
+}
+.ordia-explorer-rail-toggle:focus-visible { outline:2px solid var(--theia-focusBorder); outline-offset:-3px; }
+#ordia-navigation .ordia-nav-right { display:grid; place-items:center; min-width:28px; min-height:24px; padding:2px 5px; }
+.ordia-display-option { display:flex; align-items:center; gap:6px; margin-top:6px; }
+
+/* Prevent a restored Explorer width from consuming the editor area. */
+#theia-left-content-panel:not(.theia-mod-collapsed) { max-width: min(320px, 35vw) !important; }
+#theia-left-content-panel #shell-tab-search-view-container { margin-bottom: 48px; }
+#ordia-chat-rail { position: absolute; left: 0; z-index: 10; height: 48px; }
+#ordia-chat-rail[hidden], #ordia-workspace-start[hidden] { display: none; }
+#ordia-chat-rail[aria-expanded=true] { color: var(--theia-activityBar-foreground); background: var(--theia-activityBar-activeBackground); }
+#ordia-workspace-start {
+  position: absolute; inset: 0; z-index: 1; display: flex; flex-direction: column;
+  justify-content: center; align-items: center; padding: 20px; text-align: center;
+  background: var(--theia-editor-background); color: var(--theia-editor-foreground);
+}
+#ordia-workspace-start h1 { font-size: clamp(22px, 3vw, 34px); margin: 0 0 8px; }
+#ordia-workspace-start p { color: var(--theia-descriptionForeground); margin: 0 0 18px; }
+#ordia-workspace-start div { display: flex; gap: 7px; justify-content: center; flex-wrap: wrap; }
+#ordia-workspace-start button {
+  background: var(--theia-input-background); color: var(--theia-editor-foreground);
+  border: 1px solid var(--theia-panel-border); border-radius: 8px; padding: 7px 12px; cursor: pointer;
+}
+#ordia-workspace-start button:hover, #ordia-workspace-start button:focus-visible { border-color: var(--theia-focusBorder); }
+#ordia-view-stack { min-height: 0; min-width: 0; }
+#ordia-view-stack > .lm-SplitPanel-handle { background: var(--theia-panel-border); cursor: row-resize; }
+#ordia-view-full {
+  height: 24px; width: 24px; display: grid; place-items: center; padding: 0; margin-inline: auto 4px;
+  background: transparent; color: var(--theia-foreground); border: 1px solid transparent; border-radius: 6px; cursor: pointer;
+}
+#ordia-view-full:hover, #ordia-view-full:focus-visible { border-color: var(--theia-focusBorder); }
+
+#theia-right-content-panel .theia-sidepanel-title { text-transform: none; }
+
+#ordia-view-tools-footer { min-height: 28px; background: var(--theia-sideBar-background); }
+#ordia-view-tools-toggle {
+  width: 100%; height: 28px; display: flex; align-items: center; justify-content: space-between;
+  padding: 0 10px; border: 0; border-top: 1px solid var(--theia-panel-border);
+  color: var(--theia-foreground); background: transparent; cursor: pointer; font-size: 12px;
+}
+#ordia-view-tools-toggle:hover { background: var(--theia-list-hoverBackground); }
+#ordia-view-tools-toggle:focus-visible { outline: 2px solid var(--theia-focusBorder); outline-offset: -2px; }
